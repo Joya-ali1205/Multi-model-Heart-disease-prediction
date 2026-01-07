@@ -1,2 +1,13 @@
-# Multi-model-Heart-disease-prediction
-This project is a machine learning–based heart disease prediction system that analyzes a person’s health data to predict the likelihood of heart disease. Multiple machine learning models are trained and compared to identify the best-performing algorithm. A Streamlit web application is developed to provide a simple and interactive user interface .
+app.py – Main Streamlit web application for predicting heart disease.
+
+Heart_disease_prediction.ipynb – Jupyter notebook used for data preprocessing, training, and saving the ML models.
+
+DecisionTree.pkl – Trained Decision Tree model saved using pickle.
+
+LogisticR.pkl – Trained Logistic Regression model saved using pickle.
+
+RandomForest.pkl – Trained Random Forest model saved using pickle.
+
+SVM.pkl – Trained Support Vector Machine model saved using pickle.
+
+test_heart_data.csv – Dummy CSV file used for bulk prediction testing.
